@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.5/schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Arnav Rastogi
 
@@ -87,7 +87,7 @@ cv:
         end_date: 2025-03
         highlights:
           - Researched demand-forecasting models for time-series data, engineering 15+ features to capture seasonal and non-linear trends.
-          - Built a predictive pipeline with **CatBoost** that beat baseline ARIMA models on RMSE across 5 years of historical booking data.
+          - Built a predictive pipeline with **CatBoost** that beat baseline ARIMA models on RMSE and sMAPE across 5 years of historical booking data, with 11% lower sMAPE.
       - company: AMR India
         position: Data Analyst Intern
         location: ""
