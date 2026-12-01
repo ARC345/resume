@@ -28,6 +28,10 @@ cv:
         end_date: 2026-09
         highlights:
           - Advanced training in Probabilistic Modeling, Machine Learning foundations, and Time Series Analysis.
+          - "Verified certificates: [18.6501x Fundamentals of Statistics](https://courses.edx.org/certificates/a0c160b80ef34e1387478e986027ee33), [6.86x Machine Learning with Python](https://courses.edx.org/certificates/18cd44a497724cf982dfcf367931a8b7)."
+    certifications:
+      - "AI Fluency: Framework & Foundations, Anthropic Education, July 2026 ([verify](https://verify.skilljar.com/c/vchp5q5tayuq))"
+      - "Claude 101, Anthropic Education, July 2026 ([verify](https://verify.skilljar.com/c/h3fb3y8bitec))"
     projects:
       - name: rCiv (Knowledge Commons)
         start_date: 2025

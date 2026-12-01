@@ -29,6 +29,7 @@ cv:
         end_date: present
         highlights:
           - "Coursework: Probabilistic Modeling, Machine Learning, Time Series Analysis."
+          - "Verified certificates: [18.6501x Fundamentals of Statistics](https://courses.edx.org/certificates/a0c160b80ef34e1387478e986027ee33), [6.86x Machine Learning with Python](https://courses.edx.org/certificates/18cd44a497724cf982dfcf367931a8b7)."
 
     projects:
       - name: "Learning & Unlearning Noise in State-Space Models ([code](https://github.com/ARC345/learn-unlearn-mamba), [write-up](https://arnav.rastogi.net.in/blog/2026/mamba-noise-learning-unlearning/))"
